@@ -4,7 +4,7 @@
 
 package:
   name: r-fastnaivebayes
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 36283929170c8053ba0bad0976f60ba3b07ae1512eaedfa35e3b58059b241b12
 
 build:
-  number: 4
+  number: 5
   noarch: generic
 
   rpaths:
